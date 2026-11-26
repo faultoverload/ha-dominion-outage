@@ -1,0 +1,13 @@
+{
+  "domain": "dominion_outage",
+  "name": "Dominion Energy Outage Map",
+  "codeowners": ["@faultoverload"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/faultoverload/ha-dominion-outage",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/faultoverload/ha-dominion-outage/issues",
+  "requirements": [],
+  "version": "0.2.0"
+}

@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dominion Energy outage map",
+        "description": "Pick the county or city for the area totals. The outage at your own address is found from the Home Assistant home location. Data comes from Dominion Energy's public outage map (no account needed).",
+        "data": { "area_id": "County / city" }
+      }
+    },
+    "abort": {
+      "already_configured": "That area is already configured.",
+      "cannot_connect": "Could not read the Dominion outage map."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Outage matching",
+        "description": "An outage drawn as an area affects your home only if the area contains it. An outage shown only as a point counts if it is within this distance.",
+        "data": { "radius_m": "Point-outage match radius (metres)" }
+      }
+    }
+  }
+}
